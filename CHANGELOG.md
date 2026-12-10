@@ -1,3 +1,8 @@
+## 0.5.0
+
+* Added Swift Package Manager support for iOS (thanks @je0ngmin). The iOS sources moved to `ios/native_cutout/Sources/native_cutout/`; CocoaPods keeps working from the same files.
+* Raised the minimum to Flutter 3.41 / Dart 3.11, required by the `FlutterFramework` Swift package dependency.
+
 ## 0.4.0
 
 * Added an optional reveal animation, `CutoutRevealAnimation`, behind a separate entry point: `import 'package:native_cutout/cutout_reveal.dart'`. It is not exported from `native_cutout.dart`, so apps that only need background removal are unaffected, and it adds no dependencies.
