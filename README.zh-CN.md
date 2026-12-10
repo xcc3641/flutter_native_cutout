@@ -51,7 +51,7 @@
 
 ```yaml
 dependencies:
-  native_cutout: ^0.4.0
+  native_cutout: ^0.5.0
 ```
 
 然后执行：
@@ -60,13 +60,15 @@ dependencies:
 flutter pub get
 ```
 
+需要 Flutter **3.41+**。
+
 ## iOS 接入
 
 插件**编译目标**为 **iOS 13.0+**（与 Flutter 默认一致），**不会**抬高你 App 的最低部署版本。
 
 **运行时**的背景去除 API（`VNGenerateForegroundInstanceMaskRequest`）需要 **iOS 17.0+**；在更低版本系统上调用 `removeBackground` 会返回错误码 `UNSUPPORTED_OS`。
 
-无需修改 `Podfile`，正常安装即可：
+插件同时支持 **Swift Package Manager** 和 **CocoaPods**，Flutter 会自动选择接入方式，无需修改 `Podfile` 或 Xcode 工程。关闭 Swift Package Manager 时，正常安装 pods 即可：
 
 ```bash
 cd ios && pod install

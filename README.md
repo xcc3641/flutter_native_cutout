@@ -51,7 +51,7 @@ Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  native_cutout: ^0.4.0
+  native_cutout: ^0.5.0
 ```
 
 Then run:
@@ -60,6 +60,8 @@ Then run:
 flutter pub get
 ```
 
+Requires Flutter **3.41+**.
+
 ## iOS setup
 
 The plugin compiles against **iOS 13.0+** (Flutter's default), so it will not
@@ -67,7 +69,9 @@ raise your app's deployment target. At **runtime** the background-removal API
 (`VNGenerateForegroundInstanceMaskRequest`) requires **iOS 17.0+** — on older
 versions `removeBackground` returns the error code `UNSUPPORTED_OS`.
 
-No `Podfile` changes are required. Just run pods as usual:
+The plugin supports both **Swift Package Manager** and **CocoaPods**. Flutter
+picks the integration automatically, so no `Podfile` or Xcode changes are
+required. With Swift Package Manager turned off, run pods as usual:
 
 ```bash
 cd ios && pod install
